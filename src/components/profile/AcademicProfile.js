@@ -1,4 +1,5 @@
 import SiteLink from 'components/common/SiteLink';
+import cvData from 'data/cv.json';
 import { academicPages } from 'data/navigation';
 
 const AcademicProfile = ({ t }) => {
@@ -16,7 +17,8 @@ const AcademicProfile = ({ t }) => {
         <div className='stats'>
           <SiteLink to='/publications'>
             <strong>
-              15<span> /</span>
+              {cvData.publications.length}
+              <span> /</span>
             </strong>
             <span>{t('Publication entries')}</span>
           </SiteLink>

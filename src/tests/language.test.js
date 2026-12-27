@@ -143,13 +143,13 @@ test('Turkish publication type filters and empty-state reset use stable filter v
       name: 'Filtreleri temizle',
     }),
   );
-  expect(screen.getByText('15 yayından 5 kayıt gösteriliyor')).toBeInTheDocument();
+  expect(screen.getByText('16 yayından 5 kayıt gösteriliyor')).toBeInTheDocument();
   fireEvent.click(
     screen.getByRole('button', {
-      name: '15 yayının tümünü göster',
+      name: '16 yayının tümünü göster',
     }),
   );
-  expect(screen.getByText('15 yayından 15 kayıt gösteriliyor')).toBeInTheDocument();
+  expect(screen.getByText('16 yayından 16 kayıt gösteriliyor')).toBeInTheDocument();
 });
 
 test('profile sharing uses the selected language after switching and drops the section hash', async () => {

@@ -80,7 +80,7 @@ export const turkish = {
   'Ankara University Faculty of Medicine, Türkiye': 'Ankara Üniversitesi Tıp Fakültesi, Türkiye',
   'GPA: 3.44 / 4.00': 'Mezuniyet notu: 3,44 / 4,00',
   'RESEARCH & SCHOLARSHIP': 'ARAŞTIRMA VE AKADEMİK ÇALIŞMALAR',
-  '15 entries': '15 kayıt',
+  entries: 'kayıt',
   'Search publications': 'Yayınlarda ara',
   'Search by title, author, or keyword…': 'Başlık, yazar veya anahtar kelimeyle ara…',
   'Publication year': 'Yayın yılı',

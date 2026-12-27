@@ -22,7 +22,9 @@ const Publications = ({ t, language }) => {
   return (
     <section id='publications' className='cv-section'>
       <SectionHeading number='02' eyebrow={t('RESEARCH & SCHOLARSHIP')} title={t('Publications')}>
-        <span className='section-count'>{t('15 entries')}</span>
+        <span className='section-count'>
+          {publications.length} {t('entries')}
+        </span>
       </SectionHeading>
       <div className='publication-controls'>
         <label className='search-field'>
@@ -74,7 +76,7 @@ const Publications = ({ t, language }) => {
             )}
             <span>
               {filter === 'All publications'
-                ? 15
+                ? publications.length
                 : publications.filter((p) => p.type === filter).length}
             </span>
           </button>
@@ -88,7 +90,9 @@ const Publications = ({ t, language }) => {
       <div className='publication-list'>
         {visiblePublications.map((p) => (
           <article className='publication' key={p.id}>
-            <span className='pub-index'>{String(p.id).padStart(2, '0')}</span>
+            <span className='pub-index'>
+              {String(publications.indexOf(p) + 1).padStart(2, '0')}
+            </span>
             <div>
               <div className='pub-meta'>
                 <span>{p.year}</span>
