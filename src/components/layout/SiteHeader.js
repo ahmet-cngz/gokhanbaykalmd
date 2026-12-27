@@ -49,7 +49,12 @@ const SiteHeader = ({ t, language, setLanguage }) => {
               <Icon name='share' />
               <span>{t('Share profile')}</span>
             </button>
-            <a className='download-button' href={cvUrl} download>
+            <a
+              className='download-button'
+              href={cvUrl}
+              aria-label={`${t('Download CV')} DOCX`}
+              download
+            >
               <Icon name='download' />
               <span>
                 {t('Download CV')} <small>DOCX</small>

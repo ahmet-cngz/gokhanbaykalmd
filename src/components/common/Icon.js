@@ -15,6 +15,18 @@ const Icon = ({ name, ...props }) => {
         <circle cx='12' cy='10' r='2' />
       </>
     ),
+    book: (
+      <>
+        <path d='M12 6v15M3 4c4-1 7 0 9 2 2-2 5-3 9-2v15c-4-1-7 0-9 2-2-2-5-3-9-2Z' />
+        <path d='M6 8h3m-3 4h3m6-4h3m-3 4h3' />
+      </>
+    ),
+    research: (
+      <>
+        <path d='M3 20h18M6 20v-6m6 6V9m6 11V4' />
+        <path d='m4 10 6-5 4 3 6-6' />
+      </>
+    ),
     chevron: <path d='m6 9 6 6 6-6' />,
   };
 

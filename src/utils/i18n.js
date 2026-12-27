@@ -56,6 +56,8 @@ export const turkish = {
   'Explore publications': 'Yayınları incele',
   'View experience': 'Deneyimi görüntüle',
   'Publication entries': 'Yayın kaydı',
+  publications: 'yayın',
+  presentations: 'sunum',
   'Conference presentations': 'Kongre sunumları',
   'Medical degree awarded': 'Tıp fakültesi mezuniyeti',
   'RESEARCH THEMES': 'ARAŞTIRMA ALANLARI',
